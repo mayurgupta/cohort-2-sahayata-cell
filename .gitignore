@@ -234,3 +234,7 @@ dist-ssr
 
 # PowerPoint temporary lock files
 ~$*
+
+# PowerPoint presentation files
+*.pptx
+*.ppt
